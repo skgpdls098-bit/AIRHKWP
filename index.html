@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="어르신이 쉽게 사용할 수 있는 모바일 키오스크 앱 화면"
+    />
+    <title>시니어 키오스크</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="kiosk-shell">
+      <header class="top-bar">
+        <div>
+          <p class="brand-kicker">천천히 눌러도 괜찮습니다</p>
+          <h1>시니어 키오스크</h1>
+        </div>
+        <button class="plain-button" id="helpButton" type="button">
+          안내 켜기
+        </button>
+      </header>
+
+      <div class="guide-message" id="guideMessage" hidden></div>
+      <div class="guide-dim" id="guideDim" hidden></div>
+
+      <main id="app" aria-live="polite"></main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
